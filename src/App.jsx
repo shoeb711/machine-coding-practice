@@ -1,11 +1,11 @@
-import GridLight from "./components/GridLight";
-import StopWatch from "./components/StopWatch";
+import { FileTree } from "./components/FileTree";
+import NestedCheckBox from "./components/NestedCheckBox";
 
 function App() {
   return (
-    <div className="flex items-center justify-center w-full h-screen">
-      {/* <GridLight /> */}
-      <StopWatch />
+    <div>
+      {/* <FileTree /> */}
+      <NestedCheckBox />
     </div>
   );
 }
