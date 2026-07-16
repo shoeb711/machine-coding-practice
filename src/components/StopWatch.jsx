@@ -25,21 +25,20 @@ const StopWatch = () => {
 
     if (timerMode === "reset") {
       setTimer(0);
-      clearTimeout(interval);
-      return
+      return;
     }
     if (timerMode === "pause") {
       //   setTimer(0);
       return;
     }
     if (timerMode === "start") {
-      interval = setTimeout(() => {
+      interval = setInterval(() => {
         setTimer((prev) => prev + 1);
       }, 1000);
     }
 
-    return () => clearTimeout(interval);
-  }, [timerMode, timer]);
+    return () => clearInterval(interval);
+  }, [timerMode]);
 
   return (
     <div className="bg-gray-300 rounded-md w-64 h-48 flex items-center justify-center">

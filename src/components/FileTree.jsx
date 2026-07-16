@@ -69,7 +69,8 @@ export function FileTree() {
         }));
     }
 
-    setNode((prev) => deleteNode(prev, id));
+    // setNode((prev) => deleteNode(prev, id));
+    setNode(deleteNode(node, id));
   };
 
   return (

@@ -1,11 +1,15 @@
 import { FileTree } from "./components/FileTree";
-import NestedCheckBox from "./components/NestedCheckBox";
+import StopWatch from "./components/StopWatch";
+import Tab from "./components/Tab";
 
 function App() {
   return (
-    <div>
+    <div 
+    // className="flex justify-center items-center"
+    >
+      {/* <Tab /> */}
       {/* <FileTree /> */}
-      <NestedCheckBox />
+      <StopWatch />
     </div>
   );
 }
